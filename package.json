@@ -1,0 +1,20 @@
+{
+  "name": "email",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.48",
+    "@cloudflare/codemode": "^0.3.2",
+    "ai": "^6.0.138",
+    "zod": "^4.3.6"
+  }
+}
